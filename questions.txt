@@ -1,0 +1,10 @@
+Which keyword is used to define a class in Java?|define|class|object|struct|B
+What is the size of int data type in Java?|8 bits|16 bits|32 bits|64 bits|C
+Which method is the entry point of a Java program?|start()|run()|main()|init()|C
+Which of the following is NOT an OOP principle?|Encapsulation|Polymorphism|Compilation|Inheritance|C
+What does JVM stand for?|Java Virtual Machine|Java Variable Method|Java Verified Module|Java Visual Manager|A
+Which collection allows duplicate elements and maintains order?|Set|Map|ArrayList|HashSet|C
+Which exception is thrown when dividing by zero in Java?|NullPointerException|ArithmeticException|NumberFormatException|ArrayIndexOutOfBoundsException|B
+Which keyword is used to inherit a class in Java?|implements|inherits|extends|super|C
+What is the default value of a boolean variable in Java?|true|false|0|null|B
+Which package is automatically imported in every Java program?|java.util|java.io|java.lang|java.net|C
