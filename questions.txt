@@ -8,3 +8,13 @@ Which exception is thrown when dividing by zero in Java?|NullPointerException|Ar
 Which keyword is used to inherit a class in Java?|implements|inherits|extends|super|C
 What is the default value of a boolean variable in Java?|true|false|0|null|B
 Which package is automatically imported in every Java program?|java.util|java.io|java.lang|java.net|C
+Which OOP concept hides internal data using private fields?|Polymorphism|Inheritance|Encapsulation|Abstraction|C
+Which keyword is used to stop a loop immediately in Java?|stop|exit|break|return|C
+What does the 'static' keyword mean in Java?|Creates a new object|Belongs to the class, not an object|Used for inheritance|Defines a constant|B
+Which data type stores a single character in Java?|String|int|char|byte|C
+What is the output of: System.out.println(10 % 3)?|3|1|0|2|B
+Which Java collection does NOT allow duplicate values?|ArrayList|LinkedList|HashSet|Stack|C
+What does 'this' keyword refer to in Java?|Parent class object|Current class object|Static method|Constructor|B
+Which exception occurs when accessing an invalid array index?|NullPointerException|ClassCastException|ArithmeticException|ArrayIndexOutOfBoundsException|D
+What is the correct way to create an object in Java?|MyClass obj = MyClass();|MyClass obj = new MyClass();|object obj = new MyClass();|new MyClass obj;|B
+Which method converts a String to an integer in Java?|Integer.toInt()|parseInt()|String.toInteger()|convert.toInt()|B
