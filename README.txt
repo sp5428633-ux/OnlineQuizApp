@@ -149,3 +149,6 @@ FileHandler.java
   - saveQuestions() writes ArrayList to questions.txt
   - loadQuestions() reads questions.txt into ArrayList
   - Handles missing file and bad lines gracefully
+
+Feedback:
+     Good job on the project. The implementation is well done, and the code structure is clean and easy to understand.
